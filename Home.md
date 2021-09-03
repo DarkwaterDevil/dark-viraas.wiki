@@ -1,1 +1,1 @@
-Welcome to the dark-viraas wiki!
+Like Viraas but darker.
